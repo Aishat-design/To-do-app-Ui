@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusNote - To-Do App</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <section class="layout">
+      <section class="sidebar">
+        <div class="sidebar-up">
+          <h2 class="logo">FocusNote</h2>
+
+          <nav class="menu">
+            <a href="#" class="menu-item active">
+              <i class="ri-dashboard-line"></i> Dashboard
+            </a>
+            <a href="#" class="menu-item">
+              <i class="ri-calendar-line"></i> Calendar
+            </a>
+            <a href="#" class="menu-item">
+              <i class="ri-file-list-3-line"></i> Tasks
+            </a>
+            <a href="#" class="menu-item">
+              <i class="ri-folder-2-line"></i> Projects
+            </a>
+            <a href="#" class="menu-item">
+              <i class="ri-star-line"></i> Highlights
+            </a>
+            <a href="#" class="menu-item">
+              <i class="ri-settings-3-line"></i> Settings
+            </a>
+          </nav>
+        </div>
+
+        <div class="logout-section">
+          <a href="#" class="menu-item logout">
+            <i class="ri-logout-box-r-line"></i> Logout
+          </a>
+        </div>
+      </section>
+
+      <section class="main-content">
+        <header class="topbar">
+          <div class="top-left">
+            <h1>Your Tasks</h1>
+            <p>Stay organized and get things done today.</p>
+          </div>
+
+          <div class="top-right">
+            <div class="search-box">
+              <i class="ri-search-line"></i>
+              <input type="text" placeholder="Search tasks..." />
+            </div>
+
+            <div class="profile">
+              <img src="./images/Portrait image.JPG" alt="User" />
+            </div>
+          </div>
+        </header>
+
+        <section class="task-section">
+          <div class="task-header">
+            <h2>Today’s Focus</h2>
+            <button class="add-task-btn">
+              <i class="ri-add-line"></i> Add Task
+            </button>
+          </div>
+
+          <div class="task-grid">
+            <div class="task-card">
+              <h3>Update Landing Page</h3>
+              <p>Refine hero section and adjust typography.</p>
+              <span class="tag progress">In Progress</span>
+            </div>
+
+            <div class="task-card">
+              <h3>Client Meeting</h3>
+              <p>Discuss final revisions with the design team.</p>
+              <span class="tag completed">Completed</span>
+            </div>
+
+            <div class="task-card">
+              <h3>Email Responses</h3>
+              <p>Reply to pending travel agency collaboration emails.</p>
+              <span class="tag pending">Pending</span>
+            </div>
+
+            <div class="task-card">
+              <h3>Create Social Banner</h3>
+              <p>Design promotional banner for upcoming launch.</p>
+              <span class="tag progress">In Progress</span>
+            </div>
+
+            <div class="task-card">
+              <h3>Fix Login Bug</h3>
+              <p>Resolve UI alignment issues on mobile screens.</p>
+              <span class="tag pending">Pending</span>
+            </div>
+
+            <div class="task-card">
+              <h3>Team Sync-Up</h3>
+              <p>Quick stand-up meeting to align weekly tasks.</p>
+              <span class="tag completed">Completed</span>
+            </div>
+          </div>
+        </section>
+      </section>
+    </section>
+  </body>
+</html>
